@@ -1,0 +1,23 @@
+# notebuddy's rig. The sandbox containment comes from buddybox; the notes and
+# research workflow is this repo's own riglet.
+[rigs.notebuddy-rig.riglets]
+buddybox = [
+  "sandbox",
+  "opencode",
+]
+rigup = [
+  "code-search",
+  "coreutils",
+  "git-setup",
+  "lsp-servers",
+]
+self = [
+  "notebuddy",
+]
+
+[rigs.notebuddy-rig.config.coreutils]
+commands = "all"
+
+[rigs.notebuddy-rig.config.agent.identity]
+name = "notebuddy"
+email = "notebuddy@sunflake.invalid"
