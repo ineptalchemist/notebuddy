@@ -13,6 +13,7 @@ rigup = [
 ]
 self = [
   "notebuddy",
+  "bonsai-mcp",
 ]
 
 [rigs.notebuddy-rig.config.coreutils]
